@@ -1,0 +1,6 @@
+{
+  "name": "HAITHAM ATM",
+  "description": "محفظة HAITHAM ATM الرقمية الشاملة: تحويلات كليك، إدارة البطاقات الافتراضية، دفع الفواتير والخدمات الحكومية، ومتجر شحن الألعاب وتطبيقات Google Play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
